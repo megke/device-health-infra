@@ -1,0 +1,29 @@
+# Terraform state — never commit these
+*.tfstate
+*.tfstate.backup
+*.tfstate.*.backup
+
+# Terraform plan binary files
+tfplan.binary
+*.tfplan
+
+# Terraform working directories
+**/.terraform/
+**/.terraform.lock.hcl
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Variables files that may contain secrets
+*.auto.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI output
+plan.txt
+
+# macOS
+.DS_Store
